@@ -674,26 +674,23 @@ conferences:
       typical_submission_month: 5
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-05-18'
+      paper_submission_date: '2027-03-12'
       abstract_deadline: '2027-05-11'
       intimation_date: '2027-07-10'
       website_url: https://conf.researchr.org/home/models-2027
       camera_ready_deadline: '2027-08-05'
-      estimated: true
     - track_name: New ideas and emerging results track
-      paper_submission_date: '2027-05-25'
+      paper_submission_date: '2027-03-12'
       abstract_deadline: ''
       intimation_date: '2027-07-15'
       website_url: https://conf.researchr.org/home/models-2027
       camera_ready_deadline: '2027-08-05'
-      estimated: true
     - track_name: Tool track
-      paper_submission_date: '2027-06-08'
+      paper_submission_date: '2027-03-12'
       abstract_deadline: ''
       intimation_date: '2027-07-20'
       website_url: https://conf.researchr.org/home/models-2027
       camera_ready_deadline: '2027-08-05'
-      estimated: true
     country_code: at
   ISEC:
     full_name: Innovations in Software Engineering Conference
