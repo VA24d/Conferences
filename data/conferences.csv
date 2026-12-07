@@ -37,7 +37,7 @@ EASE,Research paper track,,2027-01-22,2027-01-15,2027-03-12,,https://conf.resear
 EASE,Short paper track,,2027-03-01,2027-02-22,2027-04-05,,https://conf.researchr.org/track/ease-2027/ease-2027-short-papers-and-emerging-results,
 EASE,In practice track,,2027-03-01,2027-02-22,2027-04-12,,https://conf.researchr.org/track/ease-2027/ease-2027-industry-papers#Call-for-Papers,
 EASE,Posters track,,2027-03-16,,2027-04-28,2027-04-20,https://conf.researchr.org/track/ease-2027/ease-2027-posters-and-vision,
-EASE,Journal first track,,2027-03-06,,2027-04-06,,https://conf.researchr.org/track/ease-2027/ease-2027-journal-first,true
+EASE,Journal first track,,2027-03-06,,2027-04-06,,https://conf.researchr.org/track/ease-2027/ease-2027-journal-first,
 EASE,Doctoral symposium,,2027-03-08,,2027-04-12,,https://conf.researchr.org/track/ease-2027/ease-2027-doctoral-symposium,
 EASE,Data and Benchmarking track,,2027-03-15,,2027-04-16,,https://conf.researchr.org/track/ease-2027/ease-2027-ai-models---data,
 EASE,Reproducibility Studies and Negative Results Track,,2027-03-01,2027-02-22,2027-04-12,2027-04-20,https://conf.researchr.org/track/ease-2027/ease-2027-reproducibility-and-negative-results,
@@ -64,7 +64,7 @@ ICSA,New ideas and emerging results track,,2026-12-10,,2027-01-28,2027-02-18,htt
 ICSA,Tool track,,2026-12-15,,2027-02-05,2027-02-20,https://conf.researchr.org/track/icsa-2027/icsa-2027-tools,true
 SEAMS,Research paper track,,2026-10-21,2026-11-21,2027-01-18,,https://conf.researchr.org/home/seams-2026,
 SEAMS,Artifacts and exemplars track,,2026-12-12,,2027-01-22,,https://conf.researchr.org/home/seams-2026,
-AGENT,Agent-Based Software Engineering Track,Agentic Engineering Workshop (Agentic AI in SE),2026-11-20,,2026-12-11,2027-01-29,https://conf.researchr.org/home/icse-2027/agent-2027,
+AGENT,Agent-Based Software Engineering Track,Agentic Engineering Workshop (Agentic AI in SE),2026-11-20,,2026-12-21,2027-01-29,https://conf.researchr.org/home/icse-2027/agent-2027,
 CAIN,Research paper track,,2026-10-30,2026-11-03,2027-01-15,2027-01-22,https://conf.researchr.org/home/cain-2026,
 CAIN,In practice track,,2026-12-01,,2027-01-20,,https://conf.researchr.org/track/cain-2026/cain-2026-industry,
 MODELS,Research paper track,,2027-03-12,2027-05-11,2027-07-10,2027-08-05,https://conf.researchr.org/home/models-2027,
@@ -76,12 +76,12 @@ ISEC,,ModSym Workshop (Modelling Symposium),2027-02-08,,2026-11-25,,https://conf
 ISEC,,VR and Emerging Tech in SE Track,2027-02-08,,2026-11-20,,https://conf.researchr.org/home/isec-2026,
 ECSA,Research paper track,,2027-04-10,2027-04-03,2027-06-12,2027-07-10,https://conf.researchr.org/home/ecsa-2027,true
 ECSA,,Agentic AI and Sustainable Software Track,2027-04-20,,2027-06-18,2027-07-10,https://conf.researchr.org/home/ecsa-2027,true
-MSR,Research paper track,,2026-12-03,2026-10-20,2027-01-20,,https://conf.researchr.org/home/msr-2027,
+MSR,Research paper track,,2027-01-08,2026-10-20,2027-01-20,,https://conf.researchr.org/home/msr-2027,
 ICPC,Research paper track,,2026-11-05,2026-10-29,2027-01-22,,https://conf.researchr.org/home/icpc-2027,
 AAMAS,Main Technical Track,,2026-10-01,2026-10-18,2027-01-20,2027-02-15,https://cyprusconferences.org/aamas2026/,
 AAMAS,Blue Sky Ideas Track,,2026-11-10,,2027-01-25,2027-02-15,https://cyprusconferences.org/aamas2026/,true
 AAMAS,Demonstrations Track,,2026-11-20,,2027-01-30,2027-02-15,https://cyprusconferences.org/aamas2026/,true
-ASE,Research paper track,,2027-05-08,2027-05-01,2027-07-24,2027-08-28,https://conf.researchr.org/home/ase-2026,true
+ASE,Research paper track,,2027-03-10,2027-03-04,2027-07-24,2027-08-28,https://conf.researchr.org/home/ase-2026,
 ASE,Industry Showcase Track,,2027-06-12,,2027-08-07,,https://conf.researchr.org/home/ase-2026,
 ASE,Tool Demonstrations Track,,2027-06-19,,2027-08-14,,https://conf.researchr.org/home/ase-2026,
 RE,Research paper track,,2027-03-20,2027-03-13,2027-05-22,2027-07-10,https://conf.researchr.org/home/re-2026,true
@@ -107,5 +107,5 @@ ICST,,Workshops (returning proposals),2026-11-04,,2026-11-06,,https://conf.resea
 ISSRE,Research paper track,,2027-04-15,,2027-06-29,,,true
 OOPSLA,Research paper track,,2026-10-15,,2026-12-29,,,true
 TACAS,Research paper track,,2026-10-15,,2026-12-29,,,true
-SIGGRAPH,Research paper track,,2027-01-15,,2027-03-31,,,true
+SIGGRAPH,Research paper track,,2027-01-28,2027-01-21,2027-03-31,,,
 SiggraphA,Research paper track,,2027-01-15,,2027-03-31,,,true

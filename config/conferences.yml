@@ -327,7 +327,6 @@ conferences:
       intimation_date: '2027-04-06'
       website_url: https://conf.researchr.org/track/ease-2027/ease-2027-journal-first
       camera_ready_deadline: ''
-      estimated: true
     - track_name: Doctoral symposium
       paper_submission_date: '2027-03-08'
       abstract_deadline: ''
@@ -621,7 +620,7 @@ conferences:
       workshop_name: Agentic Engineering Workshop (Agentic AI in SE)
       paper_submission_date: '2026-11-20'
       abstract_deadline: ''
-      intimation_date: '2026-12-11'
+      intimation_date: '2026-12-21'
       website_url: https://conf.researchr.org/home/icse-2027/agent-2027
       camera_ready_deadline: '2027-01-29'
     country_code: ie
@@ -782,7 +781,7 @@ conferences:
       typical_submission_month: 11
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2026-12-03'
+      paper_submission_date: '2027-01-08'
       abstract_deadline: '2026-10-20'
       intimation_date: '2027-01-20'
       website_url: https://conf.researchr.org/home/msr-2027
@@ -869,12 +868,11 @@ conferences:
       typical_submission_month: 5
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-05-08'
-      abstract_deadline: '2027-05-01'
+      paper_submission_date: '2027-03-10'
+      abstract_deadline: '2027-03-04'
       intimation_date: '2027-07-24'
       website_url: https://conf.researchr.org/home/ase-2026
       camera_ready_deadline: '2027-08-28'
-      estimated: true
     - track_name: Industry Showcase Track
       paper_submission_date: '2027-06-12'
       abstract_deadline: ''
@@ -1334,12 +1332,11 @@ conferences:
       typical_submission_month: 1
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-01-15'
-      abstract_deadline: ''
+      paper_submission_date: '2027-01-28'
+      abstract_deadline: '2027-01-21'
       intimation_date: '2027-03-31'
       website_url: ''
       camera_ready_deadline: ''
-      estimated: true
     country_code: un
   SiggraphA:
     full_name: SIGGRAPH Asia
