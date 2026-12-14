@@ -160,12 +160,11 @@ conferences:
       website_url: https://conf.researchr.org/track/fse-2027/fse-2027-software-engineering-education
       camera_ready_deadline: ''
     - track_name: Student research competition
-      paper_submission_date: '2027-01-26'
+      paper_submission_date: '2027-04-02'
       abstract_deadline: ''
       intimation_date: '2027-03-09'
       website_url: https://conf.researchr.org/track/fse-2027/fse-2027-student-research-competition
       camera_ready_deadline: '2027-04-02'
-      estimated: true
     - track_name: Tool track
       paper_submission_date: '2027-01-26'
       abstract_deadline: ''
@@ -592,8 +591,8 @@ conferences:
       website_url: https://conf.researchr.org/home/seams-2026
       camera_ready_deadline: ''
     - track_name: Artifacts and exemplars track
-      paper_submission_date: '2026-12-12'
-      abstract_deadline: ''
+      paper_submission_date: '2026-12-07'
+      abstract_deadline: '2026-12-05'
       intimation_date: '2027-01-22'
       website_url: https://conf.researchr.org/home/seams-2026
       camera_ready_deadline: ''
@@ -904,21 +903,20 @@ conferences:
       typical_submission_month: 3
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-03-20'
-      abstract_deadline: '2027-03-13'
+      paper_submission_date: '2027-03-01'
+      abstract_deadline: '2027-02-22'
       intimation_date: '2027-05-22'
       website_url: https://conf.researchr.org/home/re-2026
       camera_ready_deadline: '2027-07-10'
-      estimated: true
     - track_name: RE@Next! Track
-      paper_submission_date: '2027-04-10'
-      abstract_deadline: ''
+      paper_submission_date: '2027-03-19'
+      abstract_deadline: '2027-03-12'
       intimation_date: '2027-06-05'
       website_url: https://conf.researchr.org/home/re-2026
       camera_ready_deadline: ''
     - track_name: Industrial Innovation Track
-      paper_submission_date: '2027-04-17'
-      abstract_deadline: ''
+      paper_submission_date: '2027-03-19'
+      abstract_deadline: '2027-03-12'
       intimation_date: '2027-06-12'
       website_url: https://conf.researchr.org/home/re-2026
       camera_ready_deadline: ''
@@ -1192,12 +1190,11 @@ conferences:
       typical_submission_month: 3
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-03-15'
-      abstract_deadline: ''
+      paper_submission_date: '2027-02-26'
+      abstract_deadline: '2027-02-19'
       intimation_date: '2027-05-29'
       website_url: ''
       camera_ready_deadline: ''
-      estimated: true
     country_code: un
   ICST:
     full_name: International Conference on Software Testing, Verification and Validation
@@ -1261,12 +1258,11 @@ conferences:
       typical_submission_month: 4
     tracks:
     - track_name: Research paper track
-      paper_submission_date: '2027-04-15'
-      abstract_deadline: ''
+      paper_submission_date: '2027-04-16'
+      abstract_deadline: '2027-04-09'
       intimation_date: '2027-06-29'
       website_url: ''
       camera_ready_deadline: ''
-      estimated: true
     country_code: un
   OOPSLA:
     full_name: ACM Conference on Object Oriented Programming Systems Languages and

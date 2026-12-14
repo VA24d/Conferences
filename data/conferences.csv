@@ -19,7 +19,7 @@ FSE,In practice track,,2027-01-23,,2027-03-20,2027-04-03,https://conf.researchr.
 FSE,New ideas and emerging results track,,2027-02-12,,2027-03-12,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-ideas-visions-and-reflections,
 FSE,Journal first track,,2027-02-25,,2027-03-25,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-journal-first,
 FSE,Education track,,2027-01-29,,2027-03-26,,https://conf.researchr.org/track/fse-2027/fse-2027-software-engineering-education,
-FSE,Student research competition,,2027-01-26,,2027-03-09,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-student-research-competition,true
+FSE,Student research competition,,2027-04-02,,2027-03-09,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-student-research-competition,
 FSE,Tool track,,2027-01-26,,2027-03-17,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-demonstrations,
 FSE,Tutorials and technical briefings track,,2027-01-26,,2027-03-09,2027-04-02,https://conf.researchr.org/track/fse-2027/fse-2027-tutorials,true
 FSE,,LLMTrust Workshop (Trustworthy LLMs in SE),2027-02-12,,2027-03-15,,https://llmtrust2026.github.io/,
@@ -63,7 +63,7 @@ ICSA,In practice track,,2026-12-05,,2027-01-25,2027-02-18,https://conf.researchr
 ICSA,New ideas and emerging results track,,2026-12-10,,2027-01-28,2027-02-18,https://conf.researchr.org/track/icsa-2027/icsa-2027-nemi,true
 ICSA,Tool track,,2026-12-15,,2027-02-05,2027-02-20,https://conf.researchr.org/track/icsa-2027/icsa-2027-tools,true
 SEAMS,Research paper track,,2026-10-21,2026-11-21,2027-01-18,,https://conf.researchr.org/home/seams-2026,
-SEAMS,Artifacts and exemplars track,,2026-12-12,,2027-01-22,,https://conf.researchr.org/home/seams-2026,
+SEAMS,Artifacts and exemplars track,,2026-12-07,2026-12-05,2027-01-22,,https://conf.researchr.org/home/seams-2026,
 AGENT,Agent-Based Software Engineering Track,Agentic Engineering Workshop (Agentic AI in SE),2026-11-20,,2026-12-21,2027-01-29,https://conf.researchr.org/home/icse-2027/agent-2027,
 CAIN,Research paper track,,2026-10-30,2026-11-03,2027-01-15,2027-01-22,https://conf.researchr.org/home/cain-2026,
 CAIN,In practice track,,2026-12-01,,2027-01-20,,https://conf.researchr.org/track/cain-2026/cain-2026-industry,
@@ -84,9 +84,9 @@ AAMAS,Demonstrations Track,,2026-11-20,,2027-01-30,2027-02-15,https://cyprusconf
 ASE,Research paper track,,2027-03-10,2027-03-04,2027-07-24,2027-08-28,https://conf.researchr.org/home/ase-2026,
 ASE,Industry Showcase Track,,2027-06-12,,2027-08-07,,https://conf.researchr.org/home/ase-2026,
 ASE,Tool Demonstrations Track,,2027-06-19,,2027-08-14,,https://conf.researchr.org/home/ase-2026,
-RE,Research paper track,,2027-03-20,2027-03-13,2027-05-22,2027-07-10,https://conf.researchr.org/home/re-2026,true
-RE,RE@Next! Track,,2027-04-10,,2027-06-05,,https://conf.researchr.org/home/re-2026,
-RE,Industrial Innovation Track,,2027-04-17,,2027-06-12,,https://conf.researchr.org/home/re-2026,
+RE,Research paper track,,2027-03-01,2027-02-22,2027-05-22,2027-07-10,https://conf.researchr.org/home/re-2026,
+RE,RE@Next! Track,,2027-03-19,2027-03-12,2027-06-05,,https://conf.researchr.org/home/re-2026,
+RE,Industrial Innovation Track,,2027-03-19,2027-03-12,2027-06-12,,https://conf.researchr.org/home/re-2026,
 ASPLOS,Research paper track,,2027-08-15,,2027-10-29,,,true
 CAV,Research paper track,,2027-01-20,,2027-05-01,,,
 PLDI,Research paper track,,2026-11-15,,2027-01-29,,,true
@@ -98,13 +98,13 @@ ECOOP,Research paper track,,2026-11-15,,2027-01-29,,,true
 ESEM,Research paper track,,2027-05-15,,2027-07-29,,,true
 ESOP,Research paper track,,2026-10-15,,2026-12-29,,,true
 ICFP,Research paper track,,2027-03-15,,2027-05-29,,,true
-ICSME,Research paper track,,2027-03-15,,2027-05-29,,,true
+ICSME,Research paper track,,2027-02-26,2027-02-19,2027-05-29,,,
 ICST,Research Papers,,2027-01-31,,2026-12-22,,https://conf.researchr.org/track/icst-2027/icst-2027-research-papers,
 ICST,New Ideas and Emerging Results,,2027-01-13,,2027-02-19,,https://conf.researchr.org/track/icst-2027/icst-2027-nier,
 ICST,Industry,,2027-01-21,,2027-03-04,,https://conf.researchr.org/track/icst-2027/icst-2027-industry,
 ICST,Challenge Competition Track,,2027-01-15,,2027-02-15,,https://conf.researchr.org/track/icst-2027/icst-2027-challenge-competition-track,
 ICST,,Workshops (returning proposals),2026-11-04,,2026-11-06,,https://conf.researchr.org/track/icst-2027/icst-2027-workshops,
-ISSRE,Research paper track,,2027-04-15,,2027-06-29,,,true
+ISSRE,Research paper track,,2027-04-16,2027-04-09,2027-06-29,,,
 OOPSLA,Research paper track,,2026-10-15,,2026-12-29,,,true
 TACAS,Research paper track,,2026-10-15,,2026-12-29,,,true
 SIGGRAPH,Research paper track,,2027-01-28,2027-01-21,2027-03-31,,,
